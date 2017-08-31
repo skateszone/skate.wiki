@@ -1,21 +1,33 @@
 Skateboarding is one of the most fun and inexpensive ways to have fun while also exercising. It’s an activity that helps tone muscles, increase endurance and flexibility as well as burn a lot of calories. Skateboarding activity does not affect your joints and is thus safe. The [**best skateboards**](http://skateszone.com/the-top-8-best-skateboards-for-beginners-reviews-2017/) are the prebuilt ones from the shop, but as one builds confidence and becomes a pro, you can customize the skateboard to suit your needs. There are several guidelines when it comes to choosing the right skateboards.
 
-Style and comfort:
+### Style and comfort:
+
 The skating style of the skateboard user determines the type of board purchased. There are three general types of skateboards; the long boards, the street boards and the ramp boards (park boards). The main difference between the street and the ramp boards is the wheel size. Street boards are the best for people who like doing tricks and flips or even skating on the streets. Ramp boards are suited for people who use the skating park or vertical ramps. If the main purpose of your skateboard is transportation, sidewalk surfing or downhill racing, then the long board is the best skateboard for you.
 
-Choose the Deck:
+### Choose the Deck:
+
 The size of the deck affects the tricks one can do with a skateboard. Wide decks are more suited for ramp tricks while flip tricks are better accomplished with slimmer decks. Street skating also works well with smaller decks, but for people looking to learn street and ramp styles, a medium sized deck is the best alternative. Wide decks are also more suitable for skaters who use their skates for transportation purposes due to the stability that comes with it.
 
-Selecting the wheels and trucks:
+![How To Choose The Best Complete Skateboard For Beginners 2017](http://www.tactics.com/a/76bv/1/76bv.png)
+
+### Selecting the wheels and trucks:
+
 The size and the hardness of the wheels are another important consideration when choosing skateboards. The size and hardness vary depending on the purpose of skating. For skaters who like performing tricks, Ollies, kick flips and other maneuvers, small, hard wheels are the best. Vertical skaters should also go for hard wheels. The truck is dependent on the wheel size as well as the deck size. The truck size should be within a quarter inch of the deck size, and higher trucks require higher wheels.
 
-Choose the complete set of gears: 
+![How To Choose The Best Complete Skateboard For Beginners 2017](http://www.theskateboarder.net/wp-content/uploads/2016/02/cheap-skateboard-trucks-wheels.jpg)
+
+### Choose the complete set of gears: 
+
 No skateboard is complete without a set of gears. Gears allow users to enjoy the benefits and fun of skateboarding while also ensuring their safety. Beginner skateboarders should have complete sets of gears for maximum safety. Since skateboarding is mostly about having fun, the gears allow you to have that fun and stay safe at the same time. The complete gear includes knee pads, a skateboard, shoes, and a helmet. Choose the right gear depending on your needs and level of prowess.
 
-Consider the perfect size:
+### Consider the perfect size:
+
 Every beginner has always wondered, [**what size skateboard should i get**](https://www.linkedin.com/pulse/what-size-skateboard-should-i-get-skates-zone)? The leg size and the foot size of the skateboarder are the guides on the size to buy. Small footed users can get skateboards that are 7.5 inches in length, and larger footed people can add a few inches to this number. The right skateboard allows one to do tricks and maneuvers comfortably. With the board length sorted, the width is the other consideration to make. If the skateboarder were riding on ramps and rails, the deck would be wide for balance and safety.
 
-Check the Pop of the board:
+### Check the Pop of the board:
+
 The rear end of the skateboard should be concave to allow for easy flips when performing tricks. The board pop should be enough and experts have advised that stiffer boards allow the skaters to do more flips and turns. So always check the Pop of the skateboard before purchasing.
+
+![How To Choose The Best Complete Skateboard For Beginners 2017](https://i.ytimg.com/vi/4dnywbiQm0s/maxresdefault.jpg)
 
 There are [**different types of skateboards**](http://skateszone.com/different-types-of-skateboards-list-for-beginners/) to choose from and having the right board ensures a great experience. Safety should always be the primary consideration, and therefore a lot of care should be used in choosing a skateboard. When you are going to use skate boards, make sure you prioritize your safety. Don’t worry about its price. It differs from types, and you should know if it fits for you. There are skate boards for beginner and as well for the professionals. You better choose wisely. 
