@@ -24,9 +24,9 @@ Vertical skaters should also go for hard wheels. The truck is dependent on the w
 
 ### Choose the complete set of gears: 
 
-No skateboard is complete without a set of gears. Gears allow users to enjoy the benefits and fun of skateboarding while also ensuring their safety. Beginner skateboarders should have complete sets of gears for maximum safety. Since skateboarding is mostly about having fun, the gears allow you to have that fun and stay safe at the same time. 
+No skateboard is complete without a set of gears. Gears allow users to enjoy the benefits and fun of skateboarding while also ensuring their safety. Beginner skateboarders should have complete sets of gears for maximum safety. 
 
-The complete gear includes knee pads, a skateboard, shoes, and a helmet. Choose the right gear depending on your needs and level of prowess.
+Since skateboarding is mostly about having fun, the gears allow you to have that fun and stay safe at the same time. The complete gear includes knee pads, a skateboard, shoes, and a helmet. Choose the right gear depending on your needs and level of prowess.
 
 ### Consider the perfect size:
 
