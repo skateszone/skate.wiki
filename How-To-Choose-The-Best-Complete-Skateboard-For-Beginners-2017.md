@@ -40,4 +40,6 @@ The rear end of the skateboard should be concave to allow for easy flips when pe
 
 ![How To Choose The Best Complete Skateboard For Beginners 2017](https://i.ytimg.com/vi/4dnywbiQm0s/maxresdefault.jpg)
 
-There are [**different types of skateboards**](http://skateszone.com/different-types-of-skateboards-list-for-beginners/) to choose from and having the right board ensures a great experience. Safety should always be the primary consideration, and therefore a lot of care should be used in choosing a skateboard. When you are going to use skate boards, make sure you prioritize your safety. Don’t worry about its price. It differs from types, and you should know if it fits for you. There are skate boards for beginner and as well for the professionals. You better choose wisely. 
+There are [**different types of skateboards**](http://skateszone.com/different-types-of-skateboards-list-for-beginners/) to choose from and having the right board ensures a great experience. Safety should always be the primary consideration, and therefore a lot of care should be used in choosing a skateboard. 
+
+When you are going to use skate boards, make sure you prioritize your safety. Don’t worry about its price. It differs from types, and you should know if it fits for you. There are skate boards for beginner and as well for the professionals. You better choose wisely. 
