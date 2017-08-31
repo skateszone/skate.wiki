@@ -2,7 +2,9 @@ Skateboarding is one of the most fun and inexpensive ways to have fun while also
 
 ### Style and comfort:
 
-The skating style of the skateboard user determines the type of board purchased. There are three general types of skateboards; the long boards, the street boards and the ramp boards (park boards). The main difference between the street and the ramp boards is the wheel size. Street boards are the best for people who like doing tricks and flips or even skating on the streets. Ramp boards are suited for people who use the skating park or vertical ramps. If the main purpose of your skateboard is transportation, sidewalk surfing or downhill racing, then the long board is the best skateboard for you.
+The skating style of the skateboard user determines the type of board purchased. There are three general types of skateboards; the long boards, the street boards and the ramp boards (park boards). The main difference between the street and the ramp boards is the wheel size. 
+
+Street boards are the best for people who like doing tricks and flips or even skating on the streets. Ramp boards are suited for people who use the skating park or vertical ramps. If the main purpose of your skateboard is transportation, sidewalk surfing or downhill racing, then the long board is the best skateboard for you.
 
 ### Choose the Deck:
 
