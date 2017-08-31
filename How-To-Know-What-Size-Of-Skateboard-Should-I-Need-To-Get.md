@@ -1,7 +1,6 @@
 Mastering the art of skateboarding is a very delicate task. A lot of practice and dedication is needed for one to become an expert skateboarder. It is therefore very important to have the **[best skateboards for beginners](http://skateszone.com/the-top-8-best-skateboards-for-beginners-reviews-2017/)** to ensure safety and comfort during the activity. Skateboards come in various sizes, designs, colors, and shapes. Newbie skateboarders may thus find themselves asking the all-important question of **what size skateboard should I get**? In this article, I will explain some considerations that may choose from skateboards easier for you. 
 
 Skateboard Deck Size – Width
-
 Skateboard decks come in different width sizes, ranging from 6-10 inches. The size will be based on your personal preferences, but it is helpful to sample some different sizes before buying a skateboard. You can stand on your friend’s skateboard decks to know which size is the best for you. The width of the deck is largely dependent on the size of your foot and your preferred skateboarding method. People with larger feet, basically from size 12, will be more comfortable in a skateboard that is 8 inches and above. For example, my foot is size 13, and I am comfortable with the 8-10 inch deck.
 
 ![How To Know What Size Of Skateboard Should I Need To Get](http://www.tactics.com/a/76bu/1/76bu.png)
