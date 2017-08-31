@@ -14,7 +14,9 @@ The size of the deck affects the tricks one can do with a skateboard. Wide decks
 
 ### Selecting the wheels and trucks:
 
-The size and the hardness of the wheels are another important consideration when choosing skateboards. The size and hardness vary depending on the purpose of skating. For skaters who like performing tricks, Ollies, kick flips and other maneuvers, small, hard wheels are the best. Vertical skaters should also go for hard wheels. The truck is dependent on the wheel size as well as the deck size. The truck size should be within a quarter inch of the deck size, and higher trucks require higher wheels.
+The size and the hardness of the wheels are another important consideration when choosing skateboards. The size and hardness vary depending on the purpose of skating. For skaters who like performing tricks, Ollies, kick flips and other maneuvers, small, hard wheels are the best. 
+
+Vertical skaters should also go for hard wheels. The truck is dependent on the wheel size as well as the deck size. The truck size should be within a quarter inch of the deck size, and higher trucks require higher wheels.
 
 ![How To Choose The Best Complete Skateboard For Beginners 2017](http://www.theskateboarder.net/wp-content/uploads/2016/02/cheap-skateboard-trucks-wheels.jpg)
 
