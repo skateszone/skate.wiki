@@ -64,4 +64,4 @@ Personal preferences will dominate your decision at the end of the day, but you 
 
 ![How To Know What Size Of Skateboard Should I Need To Get](https://www.warehouseskateboards.com/blog/wp-content/uploads/2011/11/skateboarddecksize1.jpg)
 
-This article should help answer your questions about [**how to choose a skateboard**](https://medium.com/@skateszone/how-to-choose-a-good-skateboard-for-beginners-b6e9e0d0f6e5). If you have enjoyed this article, visit our site and get yourself an awesome skateboard with your newly acquired skateboard sizing knowledge! It’s with your support that we can continue putting out in-depth guides. Without you, we will die off! Thank you for your support!
+This article should help answer your questions about [**how to choose a skateboard**](https://github.com/skateszone/skate/wiki/How-To-Choose-The-Best-Complete-Skateboard-For-Beginners-2017). If you have enjoyed this article, visit our site and get yourself an awesome skateboard with your newly acquired skateboard sizing knowledge! It’s with your support that we can continue putting out in-depth guides. Without you, we will die off! Thank you for your support!
