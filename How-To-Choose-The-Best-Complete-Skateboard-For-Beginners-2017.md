@@ -24,11 +24,15 @@ Vertical skaters should also go for hard wheels. The truck is dependent on the w
 
 ### Choose the complete set of gears: 
 
-No skateboard is complete without a set of gears. Gears allow users to enjoy the benefits and fun of skateboarding while also ensuring their safety. Beginner skateboarders should have complete sets of gears for maximum safety. Since skateboarding is mostly about having fun, the gears allow you to have that fun and stay safe at the same time. The complete gear includes knee pads, a skateboard, shoes, and a helmet. Choose the right gear depending on your needs and level of prowess.
+No skateboard is complete without a set of gears. Gears allow users to enjoy the benefits and fun of skateboarding while also ensuring their safety. Beginner skateboarders should have complete sets of gears for maximum safety. Since skateboarding is mostly about having fun, the gears allow you to have that fun and stay safe at the same time. 
+
+The complete gear includes knee pads, a skateboard, shoes, and a helmet. Choose the right gear depending on your needs and level of prowess.
 
 ### Consider the perfect size:
 
-Every beginner has always wondered, [**what size skateboard should i get**](https://www.linkedin.com/pulse/what-size-skateboard-should-i-get-skates-zone)? The leg size and the foot size of the skateboarder are the guides on the size to buy. Small footed users can get skateboards that are 7.5 inches in length, and larger footed people can add a few inches to this number. The right skateboard allows one to do tricks and maneuvers comfortably. With the board length sorted, the width is the other consideration to make. If the skateboarder were riding on ramps and rails, the deck would be wide for balance and safety.
+Every beginner has always wondered, [**what size skateboard should i get**](https://www.linkedin.com/pulse/what-size-skateboard-should-i-get-skates-zone)? The leg size and the foot size of the skateboarder are the guides on the size to buy. Small footed users can get skateboards that are 7.5 inches in length, and larger footed people can add a few inches to this number.
+
+ The right skateboard allows one to do tricks and maneuvers comfortably. With the board length sorted, the width is the other consideration to make. If the skateboarder were riding on ramps and rails, the deck would be wide for balance and safety.
 
 ### Check the Pop of the board:
 
