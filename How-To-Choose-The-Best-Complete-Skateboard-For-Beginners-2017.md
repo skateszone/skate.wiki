@@ -30,7 +30,7 @@ Since skateboarding is mostly about having fun, the gears allow you to have that
 
 ### Consider the perfect size:
 
-Every beginner has always wondered, [**what size skateboard should i get**](https://www.linkedin.com/pulse/what-size-skateboard-should-i-get-skates-zone)? The leg size and the foot size of the skateboarder are the guides on the size to buy. Small footed users can get skateboards that are 7.5 inches in length, and larger footed people can add a few inches to this number.
+Every beginner has always wondered about how to choose a skateboard fit him perfectly. The leg size and the foot size of the skateboarder are the guides on the size to buy. Small footed users can get skateboards that are 7.5 inches in length, and larger footed people can add a few inches to this number. And, [different types of skateboards](http://skateszone.com/different-types-of-skateboards-list-for-beginners/) also have various sizes for you to choose
 
  The right skateboard allows one to do tricks and maneuvers comfortably. With the board length sorted, the width is the other consideration to make. If the skateboarder were riding on ramps and rails, the deck would be wide for balance and safety.
 
@@ -40,6 +40,6 @@ The rear end of the skateboard should be concave to allow for easy flips when pe
 
 ![How To Choose The Best Complete Skateboard For Beginners 2017](https://i.ytimg.com/vi/4dnywbiQm0s/maxresdefault.jpg)
 
-There are [**different types of skateboards**](http://skateszone.com/different-types-of-skateboards-list-for-beginners/) to choose from and having the right board ensures a great experience. Safety should always be the primary consideration, and therefore a lot of care should be used in choosing a skateboard. 
+There are [**types of skateboards list**](https://github.com/skateszone/skate/wiki/How-Many-Different-Types-Of-Skateboards-List--For-Beginners) to choose from and having the right board ensures a great experience. Safety should always be the primary consideration, and therefore a lot of care should be used in choosing a skateboard. 
 
 When you are going to use skate boards, make sure you prioritize your safety. Don’t worry about its price. It differs from types, and you should know if it fits for you. There are skate boards for beginner and as well for the professionals. You better choose wisely. 
