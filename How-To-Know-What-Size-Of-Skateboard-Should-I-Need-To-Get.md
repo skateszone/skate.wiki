@@ -60,8 +60,8 @@ Deck width: 7.3”+.
 For skaters nine to twelve years old between 4’5” plus 5’2” tall whose sizes of the shoe are 7-8.
 Skateboards with a deck width of 7.5”+ and an average deck length of 29”+ are for skaters above 13 years of age. They will mostly be taller than 5’3” along with a shoe size of nine and up. 
 
-Personal preferences will dominate your decision at the end of the day, but you can use this chart as a general rule when looking at the **[different types of skateboards](http://skateszone.com/different-types-of-skateboards-list-for-beginners/)**.
+Personal preferences will dominate your decision at the end of the day, but you can use this chart as a general rule when looking at the different types of skateboards
 
 ![How To Know What Size Of Skateboard Should I Need To Get](https://www.warehouseskateboards.com/blog/wp-content/uploads/2011/11/skateboarddecksize1.jpg)
 
-This article should help answer your questions about [**how to choose a skateboard**](https://github.com/skateszone/skate/wiki/How-To-Choose-The-Best-Complete-Skateboard-For-Beginners-2017). If you have enjoyed this article, visit our site and get yourself an awesome skateboard with your newly acquired skateboard sizing knowledge! It’s with your support that we can continue putting out in-depth guides. Without you, we will die off! Thank you for your support!
+This article should help answer your questions about [**how to buy a skateboard**](https://plus.google.com/u/0/communities/105196150461691528392). If you have enjoyed this article, visit our site and get yourself an awesome skateboard with your newly acquired skateboard sizing knowledge! It’s with your support that we can continue putting out in-depth guides. Without you, we will die off! Thank you for your support!
