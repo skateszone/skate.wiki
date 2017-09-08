@@ -1,4 +1,4 @@
-Newbie skateboarders may thus find themselves asking the all-important question of [**what size skateboard should i get**](https://github.com/skateszone/skate/wiki/How-To-Know-What-Size-Of-Skateboard-Should-I-Need-To-Get)? In this article, I will explain some considerations that may choose from skateboards easier for you.
+Newbie skateboarders may thus find themselves asking the all-important question of [what size skateboard should i get](https://github.com/skateszone/skate/wiki/How-To-Know-What-Size-Of-Skateboard-Should-I-Need-To-Get)? In this article, I will explain some considerations that may choose from skateboards easier for you.
 
 Mastering the art of skateboarding is a very delicate task. A lot of practice and dedication is needed for one to become an expert skateboarder. It is therefore very important to have the **[best skateboard for beginners](http://skateszone.com/the-top-8-best-skateboards-for-beginners-reviews-2017/)** to ensure safety and comfort during the activity. Skateboards come in various sizes, designs, colors, and shapes. 
 
