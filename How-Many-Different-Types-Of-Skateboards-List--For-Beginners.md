@@ -2,27 +2,27 @@ As a beginner, skateboarding can be tough and challenging, especially if you do 
 
 Therefore, if you are faced with the challenges of buying skateboard, you firstly should keep in mind how many type of skateboards there are and what kind of skateboarding you want.
 
-**Old School**: Back in the 80s, skating was huge. In those days, however, the wild original deck shapes where seeing resurgence in the 21st century. Then, classic skateboards can sell for big bucks, especially on auction sites. 
+**Old School:** Back in the 80s, skating was huge. In those days, however, the wild original deck shapes where seeing resurgence in the 21st century. Then, classic skateboards can sell for big bucks, especially on auction sites. 
 Old school skateboards usually have a square tail, with widths going over 9 inches. 
 
 Some tend to have a nose, although not necessarily required. Riders of those days do not often do flip tricks. These skateboards usually have bigger or larger and softer setups. More so, these old school skateboards have wider tracks that perfectly match the wider deck. 
 
-Street Boards: The modern street or park boards are sometimes referred to as the Popsicle. This is considering the fact that they evolved into its homogeneous look over time. Initially, park boards have different shapes. Came along with the standardized tricks over time, the shapes of the boards were not left behind. 
+**Street Boards:** The modern street or park boards are sometimes referred to as the Popsicle. This is considering the fact that they evolved into its homogeneous look over time. Initially, park boards have different shapes. Came along with the standardized tricks over time, the shapes of the boards were not left behind. 
 
 ![different types of skateboards](http://www.besportier.com/archives/bmw-street-carver-skateboard-3.jpg)
 
 This type of skateboards is prohibitively expensive. In most cases, street boards usually come in 33 inches in length. More so, their width usually varies from 7.5 to 8.75 inches. Amazingly, street boards usually have smaller, durable and tougher wheels. 
 
-Cruiser Boards: Generally, cruisers are designed for transportation and fun kicking. They usually have a useful tail. Unlike most other types of skateboards, they do not have kick nose. Their shape varies widely from the most little Penny boards to those that fit firmly into the long board's groups.
+**Cruiser Boards:** Generally, cruisers are designed for transportation and fun kicking. They usually have a useful tail. Unlike most other types of skateboards, they do not have kick nose. Their shape varies widely from the most little Penny boards to those that fit firmly into the long board's groups.
 
- On average, in spite of the fact that they are characteristical of the same length as the park boards, they tend to appear wider. Interestingly, a high-quality cruiser that is painstakingly made to fit with big, long board-type wheels and ideal bearings is capable of attaining more than thought possible speeds. 
+On average, in spite of the fact that they are characteristical of the same length as the park boards, they tend to appear wider. Interestingly, a high-quality cruiser that is painstakingly made to fit with big, long board-type wheels and ideal bearings is capable of attaining more than thought possible speeds. 
 Cruisers are intentionally and carefully planned for carving more than just outright speed. 
 
-Long Board: Modern long boards picture are believed to have developed gradually in the early 90s. The first examples were just shaped down snowboards. However, as interest grew, its producers began to produce different types of efficient and aesthetically pleasing boards. Unlike most another type of longboards, top-mount boards can reach excellent speeds whilst going downhill.
+**Long Board:** Modern long boards picture are believed to have developed gradually in the early 90s. The first examples were just shaped down snowboards. However, as interest grew, its producers began to produce different types of efficient and aesthetically pleasing boards. Unlike most another type of longboards, top-mount boards can reach excellent speeds whilst going downhill.
 
 Other downhill shapes such as the drop-through deck and the drop-down deck amongst others are specially designed to enable the skater perfectly lower to the ground for stability. Another type of best longboards for beginners is the pintail long boards. They can be as long as 44 inches and are specially designed for cruising. 
 
-Short Boards: These are the shortest style of boards and are manufactured and shaped for one to get air and perform different types of tricks. If therefore, you are leaning towards street skating, a short board style deck will surely be an excellent choice for you. 
+**Short Boards:** These are the shortest style of boards and are manufactured and shaped for one to get air and perform different types of tricks. If therefore, you are leaning towards street skating, a short board style deck will surely be an excellent choice for you. 
 
 ![different types of skateboards](https://cdn.shopify.com/s/files/1/0000/5597/products/LaVecchia_141202_Grain2752.jpg)
 
