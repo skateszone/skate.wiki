@@ -14,7 +14,7 @@ The width of the deck is largely dependent on the size of your foot and your pre
 
 As said earlier, the method of skating also determines the deck size you buy. If you prefer street skating, smaller width decks are the ideal choice as they allow you to do different tricks with the skateboards. Decks that have a width of between 7.25-7.75 inches are the best choice based on your foot size. For skateboarders who ride pool, vertical or transitions, wider decks are the best. 
 
-This is because they offer stability and are comfortable when the speed is increased. The most preferred width for the wide skates is 8.25 inches. Any deck that is between 7.75 and 8.25 inches will be good for different skating styles. All you need to remember is that there is no perfect size and it boils down to your personal preferences.
+This is because they offer stability and are comfortable when the speed is increased. The most preferred width for the wide skates is 8.25 inches. Any deck that is between 7.75 and 8.25 inches will be good for different skating styles. All you need to remember is that there is no perfect size and it boils down to your personal preferences. It is like there are many [**different types of skateboards**](https://github.com/skateszone/skate/wiki/How-Many-Different-Types-Of-Skateboards-List--For-Beginners) that you can see but you just choose the one you like.
 
 ### Skateboard Deck Size – Length
 
