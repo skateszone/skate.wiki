@@ -5,7 +5,7 @@ Therefore, if you are faced with the challenges of buying skateboard, you firstl
 **Old School:** Back in the 80s, skating was huge. In those days, however, the wild original deck shapes where seeing resurgence in the 21st century. Then, classic skateboards can sell for big bucks, especially on auction sites. 
 Old school skateboards usually have a square tail, with widths going over 9 inches. 
 
-Some tend to have a nose, although not necessarily required. Riders of those days do not often do flip tricks. These skateboards usually have bigger or larger and softer setups. More so, these old school skateboards have wider tracks that perfectly match the wider deck. 
+These skateboards usually have bigger or larger and softer setups. More so, these old school skateboards have wider tracks that perfectly match the wider deck. Some tend to have a nose, although not necessarily required. Riders of those days do not often do flip tricks.
 
 **Street Boards:** The modern street or park boards are sometimes referred to as the Popsicle. This is considering the fact that they evolved into its homogeneous look over time. Initially, park boards have different shapes. Came along with the standardized tricks over time, the shapes of the boards were not left behind. 
 
