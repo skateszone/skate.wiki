@@ -15,7 +15,7 @@ This type of skateboards is prohibitively expensive. In most cases, street board
 
 **Cruiser Boards:** Generally, cruisers are designed for transportation and fun kicking. They usually have a useful tail. Unlike most other types of skateboards, they do not have kick nose. Their shape varies widely from the most little Penny boards to those that fit firmly into the long board's groups.
 
-On average, in spite of the fact that they are characteristical of the same length as the park boards, they tend to appear wider. Interestingly, a high-quality cruiser that is painstakingly made to fit with big, long board-type wheels and ideal bearings is capable of attaining more than thought possible speeds. 
+On average, in spite of the fact that they are characteristics of the same length as the park boards, they tend to appear wider. Interestingly, a high-quality cruiser that is painstakingly made to fit with big, long board-type wheels and ideal bearings is capable of attaining more than thought possible speeds. 
 Cruisers are intentionally and carefully planned for carving more than just outright speed. 
 
 **Long Board:** Modern long boards picture are believed to have developed gradually in the early 90s. The first examples were just shaped down snowboards. However, as interest grew, its producers began to produce different types of efficient and aesthetically pleasing boards. Unlike most another type of longboards, top-mount boards can reach excellent speeds whilst going downhill.
