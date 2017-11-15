@@ -20,8 +20,6 @@ This is because they offer stability and are comfortable when the speed is incre
 
 The length of a skateboard is dependent on the skating style you prefer. The average deck length ranges from 28-33 inches, with shorter decks reserved for younger skaters. These short ones are called minis. It’s good to note that the length of a skateboarding deck does not affect you unless you want to experiment long boarding.
 
-![How To Know What Size Of Skateboard Should I Need To Get](http://skateszone.com/wp-content/uploads/2017/09/2-3.jpg)
-
 ### Skateboard Nose and Tail
 
 While the skateboard nose and tail are not measured individually, there is an easy way to tell them apart. The nose is normally wider than the tail while the tail has a sharp angle, unlike the nose. The wide nose helps you perform flips better while making it easy to guide the skateboard in the direction you wish to go. 
@@ -38,7 +36,7 @@ Trucks connect the wheels to the deck. The truck width should be proportionate t
 
 Low trucks are best suited for stationary skateboarding while the higher trucks are more suited for fast skateboarding. There is also a part of the trucks that is known as a bushing. A stiffer bushing makes it harder for the trucks to turn. It provides more stability, but for the fast skaters, you are better off with softer bushings.
 
-![How To Know What Size Of Skateboard Should I Need To Get](http://www.tactics.com/a/76cz/1/76cz.png)
+![How To Know What Size Of Skateboard Should I Need To Get](http://skateszone.com/wp-content/uploads/2017/09/2-3.jpg)
 
 ## Skateboard Size Chart
 
