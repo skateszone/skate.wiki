@@ -12,7 +12,7 @@ Street boards are the best for people who like doing tricks and flips or even sk
 
 The size of the deck affects the tricks one can do with a skateboard. Wide decks are more suited for ramp tricks while flip tricks are better accomplished with slimmer decks. Street skating also works well with smaller decks, but for people looking to learn street and ramp styles, a medium sized deck is the best alternative. Wide decks are also more suitable for skaters who use their skates for transportation purposes due to the stability that comes with it.
 
-![How To Choose The Best Complete Skateboard For Beginners 2017](http://www.tactics.com/a/76bv/1/76bv.png)
+![How To Choose The Best Complete Skateboard For Beginners 2017](http://skateszone.com/wp-content/uploads/2017/11/1.jpg)
 
 ### Selecting the wheels and trucks:
 
@@ -20,7 +20,7 @@ The size and the hardness of the wheels are another important consideration when
 
 Vertical skaters should also go for hard wheels. The truck is dependent on the wheel size as well as the deck size. The truck size should be within a quarter inch of the deck size, and higher trucks require higher wheels.
 
-![How To Choose The Best Complete Skateboard For Beginners 2017](http://www.theskateboarder.net/wp-content/uploads/2016/02/cheap-skateboard-trucks-wheels.jpg)
+![How To Choose The Best Complete Skateboard For Beginners 2017](http://skateszone.com/wp-content/uploads/2017/11/2.jpg)
 
 ### Choose the complete set of gears: 
 
@@ -38,7 +38,7 @@ Every beginner has always wondered about how to choose a skateboard fit him perf
 
 The rear end of the skateboard should be concave to allow for easy flips when performing tricks. The board pop should be enough and experts have advised that stiffer boards allow the skaters to do more flips and turns. So always check the Pop of the skateboard before purchasing.
 
-![How To Choose The Best Complete Skateboard For Beginners 2017](https://i.ytimg.com/vi/4dnywbiQm0s/maxresdefault.jpg)
+![How To Choose The Best Complete Skateboard For Beginners 2017](http://skateszone.com/wp-content/uploads/2017/11/3.jpg)
 
 There are types of skateboards list to choose from and having the right board ensures a great experience. Safety should always be the primary consideration, and therefore a lot of care should be used in choosing a skateboard. 
 
