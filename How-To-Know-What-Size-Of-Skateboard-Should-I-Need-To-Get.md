@@ -10,7 +10,7 @@ Skateboard decks come in different width sizes, ranging from 6-10 inches. The si
 
 The width of the deck is largely dependent on the size of your foot and your preferred skateboarding method. People with larger feet, basically from size 12, will be more comfortable in a skateboard that is 8 inches and above. For example, my foot is size 13, and I am comfortable with the 8-10 inch deck.
 
-![How To Know What Size Of Skateboard Should I Need To Get](http://www.tactics.com/a/76bu/1/76bu.png)
+![How To Know What Size Of Skateboard Should I Need To Get](http://skateszone.com/wp-content/uploads/2017/09/1-2.jpg)
 
 As said earlier, the method of skating also determines the deck size you buy. If you prefer street skating, smaller width decks are the ideal choice as they allow you to do different tricks with the skateboards. Decks that have a width of between 7.25-7.75 inches are the best choice based on your foot size. For skateboarders who ride pool, vertical or transitions, wider decks are the best. 
 
@@ -20,7 +20,7 @@ This is because they offer stability and are comfortable when the speed is incre
 
 The length of a skateboard is dependent on the skating style you prefer. The average deck length ranges from 28-33 inches, with shorter decks reserved for younger skaters. These short ones are called minis. It’s good to note that the length of a skateboarding deck does not affect you unless you want to experiment long boarding.
 
-![How To Know What Size Of Skateboard Should I Need To Get](http://www.tactics.com/a/76bv/1/76bv.png)
+![How To Know What Size Of Skateboard Should I Need To Get](http://skateszone.com/wp-content/uploads/2017/09/2-3.jpg)
 
 ### Skateboard Nose and Tail
 
@@ -64,7 +64,7 @@ Skateboards with a deck width of 7.5”+ and an average deck length of 29”+ ar
 
 Personal preferences will dominate your decision at the end of the day, but you can use this chart as a general rule when looking at the different types of skateboards
 
-![How To Know What Size Of Skateboard Should I Need To Get](https://www.warehouseskateboards.com/blog/wp-content/uploads/2011/11/skateboarddecksize1.jpg)
+![How To Know What Size Of Skateboard Should I Need To Get](http://skateszone.com/wp-content/uploads/2017/09/3.jpg)
 
 This article should help answer your questions about how to choose a [**best skateboard for beginners**](https://medium.com/@skateszone/how-to-choose-a-good-skateboard-for-beginners-b6e9e0d0f6e5
 ). If you have enjoyed this article, visit our site and get yourself an awesome skateboard with your newly acquired skateboard sizing knowledge! It’s with your support that we can continue putting out in-depth guides. Without you, we will die off! Thank you for your support!
