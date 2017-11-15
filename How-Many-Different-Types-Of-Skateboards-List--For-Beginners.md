@@ -9,7 +9,7 @@ These skateboards usually have bigger or larger and softer setups. More so, thes
 
 **Street Boards:** The modern street or park boards are sometimes referred to as the Popsicle. This is considering the fact that they evolved into its homogeneous look over time. Initially, park boards have different shapes. Came along with the standardized tricks over time, the shapes of the boards were not left behind. 
 
-![different types of skateboards](http://www.besportier.com/archives/bmw-street-carver-skateboard-3.jpg)
+![different types of skateboards](http://skateszone.com/wp-content/uploads/2017/09/1-1.jpg)
 
 This type of skateboards is prohibitively expensive. In most cases, street boards usually come in 33 inches in length. More so, their width usually varies from 7.5 to 8.75 inches. Amazingly, street boards usually have smaller, durable and tougher wheels. 
 
@@ -24,7 +24,7 @@ Other downhill shapes such as the drop-through deck and the drop-down deck among
 
 **Short Boards:** These are the shortest style of boards and are manufactured and shaped for one to get air and perform different types of tricks. If therefore, you are leaning towards street skating, a short board style deck will surely be an excellent choice for you. 
 
-![different types of skateboards](https://cdn.shopify.com/s/files/1/0000/5597/products/LaVecchia_141202_Grain2752.jpg)
+![different types of skateboards](http://skateszone.com/wp-content/uploads/2017/09/2-2.jpg)
 
 It is noteworthy to know that skateboards come in a wide range of shapes. Interestingly, each style of deck is manufactured and designed for a particular type of skateboarding. Therefore, the shape of board you choose should perfectly match the style you intend skating. 
 
