@@ -1,3 +1,0 @@
-[**Best Ping Pong Robot**](https://github.com/skateszone/skate/wiki/Best-Ping-Pong-Robot)
-
-Content is Updating...
