@@ -2,7 +2,7 @@
 
 ![best skateboard brands](https://static1.squarespace.com/static/51292042e4b0dc8d3ddb253e/t/56313e98e4b04922c1fda908/1446067869295/?format=750w)
 
-This particular company started back in 1992, and since then it became one of the most prominent skateboard makers in the world. If you want to purchase one of the best skateboard brands, you should choose the one.
+This particular company started back in 1992, and since then it became one of the most prominent skateboard makers in the world. If you want to purchase one of the **best skateboard brands**, you should choose the one.
 
 Apart from being the most beautiful with evident aesthetics that will appeal both female and male skateboarders, you will also get eco-friendly mindset and all materials inside. According to experts, Element decks are perfect taste when it comes to skateboarding decks.
 
@@ -22,7 +22,7 @@ Plan B decks have a lot of materials that will make it slide better. You don’t
  
 ![best skateboard brands](http://www.zeroskateboards.com/zero/sp15/D1/images/xdecks-01.jpg.pagespeed.ic._KW6Hr1x40.jpg)
 
-If you want to purchase one of the best skateboard brands on the market, you should choose Zero Skateboards. It is one of the oldest skateboard brands that started back in the last century. Most of them contain significant and sturdy materials that will provide you additional toughness and response. At the same time, you will enjoy substantial graphics and other features such as bottom surface, which makes it perfect for slides. 
+If you want to purchase one of the **best skateboard brands** on the market, you should choose Zero Skateboards. It is one of the oldest skateboard brands that started back in the last century. Most of them contain significant and sturdy materials that will provide you additional toughness and response. At the same time, you will enjoy substantial graphics and other features such as bottom surface, which makes it perfect for slides. 
 
 If you want to purchase this particular skateboard deck, you won’t get wrong anyhow. You will enjoy fantastic appearance with black and white skulls style that will increase your confidence and enjoyment.
 
