@@ -1,3 +1,6 @@
+We can easily say that the main consideration when it comes to skateboards is the brand. There are numerous brands available on the market, but it is difficult to determine which one is the best for you. At the same time there are different types and skateboard sizes that you can use for various purposes. If you want to know everything about the best skateboard brands, stay with us and enjoy reading the further article.
+Here we decided to present you different types of skateboard brands available in the marketplace.
+
 1. Element Skateboards
 
 ![best skateboard brands](https://static1.squarespace.com/static/51292042e4b0dc8d3ddb253e/t/56313e98e4b04922c1fda908/1446067869295/?format=750w)
