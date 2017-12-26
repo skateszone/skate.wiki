@@ -1,6 +1,6 @@
 Skateboarding is one of the most fun and inexpensive ways to have fun while also exercising. It’s an activity that helps tone muscles, increase endurance and flexibility as well as burn a lot of calories. Skateboarding activity does not affect your joints and is thus safe. 
 
-Skateboarding is safe but it does not mean that you just need put the feet on the deck and skate, and do not care about the quality of the skateboard. So, in order to firstly ensure your safe, then have the perfect performance, you need a list of **>>>** [**best skateboards**](http://skateszone.com/the-top-8-best-skateboards-for-beginners-reviews-2017/). The best skateboards are the prebuilt ones from the shop, but as one builds confidence and becomes a pro, you can customize the skateboard to suit your needs. There are several guidelines when it comes to choosing the right skateboards.
+Skateboarding is safe but it does not mean that you just need put the feet on the deck and skate, and do not care about the quality of the skateboard. So, in order to firstly ensure your safe, then have the perfect performance, you need a list of [**best skateboards**](http://skateszone.com/the-top-8-best-skateboards-for-beginners-reviews-2017/). The best skateboards are the prebuilt ones from the shop, but as one builds confidence and becomes a pro, you can customize the skateboard to suit your needs. There are several guidelines when it comes to choosing the right skateboards.
 
 ### Style and comfort:
 
@@ -30,9 +30,9 @@ Since skateboarding is mostly about having fun, the gears allow you to have that
 
 ### Consider the perfect size:
 
-Every beginner has always wondered about how to choose a skateboard fit him perfectly. The leg size and the foot size of the skateboarder are the guides on the size to buy. Small footed users can get skateboards that are 7.5 inches in length, and larger footed people can add a few inches to this number. And, [different types of skateboards](http://skateszone.com/different-types-of-skateboards-list-for-beginners/) also have various sizes for you to choose
+Every beginner has always wondered about how to choose a skateboard fit him perfectly. The leg size and the foot size of the skateboarder are the guides on the size to buy. Small footed users can get skateboards that are 7.5 inches in length, and larger footed people can add a few inches to this number.
 
- The right skateboard allows one to do tricks and maneuvers comfortably. With the board length sorted, the width is the other consideration to make. If the skateboarder were riding on ramps and rails, the deck would be wide for balance and safety.
+ The right skateboard allows one to do tricks and maneuvers comfortably, that the reason why we usually recommend you to choose the [**best skateboard brands**](https://medium.com/@skateszone/best-skateboard-brands-7c4f7d144ea1) for great experience. With the board length sorted, the width is the other consideration to make. If the skateboarder were riding on ramps and rails, the deck would be wide for balance and safety.
 
 ### Check the Pop of the board:
 
@@ -40,6 +40,6 @@ The rear end of the skateboard should be concave to allow for easy flips when pe
 
 ![How To Choose The Best Complete Skateboard For Beginners 2017](http://skateszone.com/wp-content/uploads/2017/11/3.jpg)
 
-There are types of skateboards list to choose from and having the right board ensures a great experience. Safety should always be the primary consideration, and therefore a lot of care should be used in choosing a skateboard. 
+There are types of [**best skateboards**](https://medium.com/@skateszone/how-to-choose-a-good-skateboard-for-beginners-b6e9e0d0f6e5) list to choose from and having the right board ensures a great experience. Safety should always be the primary consideration, and therefore a lot of care should be used in choosing a skateboard. 
 
 When you are going to use skate boards, make sure you prioritize your safety. Don’t worry about its price. It differs from types, and you should know if it fits for you. There are skate boards for beginner and as well for the professionals. You better choose wisely. 
