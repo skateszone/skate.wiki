@@ -1,7 +1,8 @@
-We can easily say that the main consideration when it comes to skateboards is the brand. There are numerous brands available on the market, but it is difficult to determine which one is the best skateboard brands for you. At the same time there are different types and skateboard sizes that you can use for various purposes.
+We can easily say that the main consideration when it comes to skateboards is the brand. There are numerous brands available on the market, but it is difficult to determine which one is the [**best skateboard brands**](https://github.com/skateszone/skate/wiki/Best-Skateboard-Brands-List) for you. At the same time there are different types and skateboard sizes that you can use for various purposes.
 
-If you want to know everything about the best skateboard brands, stay with us and enjoy reading the further article.
-Here we decided to present you different types of skateboard brands available in the marketplace.
+Many of the most popular skateboard brands sponsor teams of skaters, like Zero's Jamie Thomas and Element's Bam Margera. Professional skaters are often good sources of information for you to refer when choosing a skateboard. If a pro skater rides a certain board, there is a good chance that if he or she finds that it is high enough quality you will also like the board. Users looking for a new skateboard will want to research a variety of different brands to find the one that best suits their needs, based on function and features.
+
+Knowing all your demand, we have built up a summarized list of [**best skateboard brands**](http://skateszone.com/the-top-8-best-skateboards-for-beginners-reviews-2017/) that you can know the details or the whole features of each within a short period of time.
 
 1. Element Skateboards
 
