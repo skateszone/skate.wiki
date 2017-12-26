@@ -11,7 +11,7 @@ These skateboards usually have bigger or larger and softer setups. More so, thes
 
 ![different types of skateboards](http://skateszone.com/wp-content/uploads/2017/09/1-1.jpg)
 
-This type of skateboards is prohibitively expensive. In most cases, street boards usually come in 33 inches in length. More so, their width usually varies from 7.5 to 8.75 inches. Amazingly, street boards usually have smaller, durable and tougher wheels. 
+This type of skateboards is prohibitively expensive. But, expensiveness has its value, with pricey skateboards under the [**best skateboard brands**](https://medium.com/@skateszone/best-skateboard-brands-7c4f7d144ea1) you can have great experience. In most cases, street boards usually come in 33 inches in length. More so, their width usually varies from 7.5 to 8.75 inches. Amazingly, street boards usually have smaller, durable and tougher wheels. 
 
 **Cruiser Boards:** Generally, cruisers are designed for transportation and fun kicking. They usually have a useful tail. Unlike most other types of skateboards, they do not have kick nose. Their shape varies widely from the most little Penny boards to those that fit firmly into the long board's groups.
 
