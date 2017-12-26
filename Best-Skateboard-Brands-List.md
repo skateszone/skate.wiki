@@ -97,3 +97,5 @@ But still, you should have in mind that POSITIV skateboards come with great feat
 Habitat is one of the most popular and best skateboard brands on the market. You will enjoy in stylish, earthy, calm feel during the driving. It is similar as Element, but without additional features that makes it professional. Even though Habitat is less known when it comes to skateboard, you will still get high quality and durable board. 
 
 All boards contain iconic and artistic graphics for better appearance. You can choose various types of Habitat skateboards such as those with lighter deck, corrugated bottom ply decks or earth tone decks.
+
+Nowadays, there are a plenty of skateboard brands in the market, so it is not easy to find the [**best skateboards**](https://medium.com/@skateszone/how-to-choose-a-good-skateboard-for-beginners-b6e9e0d0f6e5). We are glad to give you all necessary informations within an article
