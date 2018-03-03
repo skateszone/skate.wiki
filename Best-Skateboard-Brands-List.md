@@ -2,7 +2,7 @@ We can easily say that the main consideration when it comes to skateboards is th
 
 Many of the most popular skateboard brands sponsor teams of skaters, like Zero's Jamie Thomas and Element's Bam Margera. Professional skaters are often good sources of information for you to refer when choosing a skateboard. If a pro skater rides a certain board, there is a good chance that if he or she finds that it is high enough quality you will also like the board. Users looking for a new skateboard will want to research a variety of different brands to find the one that best suits their needs, based on function and features.
 
-Knowing all your demand, we have built up a summarized list of best skateboard brands that you can know the details or the whole features of each within a short period of time.
+Knowing all your demand, we have built up a summarized list of [**best skateboards**](https://github.com/skateszone/skate/wiki/Best-Skateboard-Brands-List) brands that you can know the details or the whole features of each within a short period of time.
 
 1. Element Skateboards
 
