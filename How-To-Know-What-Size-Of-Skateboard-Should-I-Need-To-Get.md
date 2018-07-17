@@ -24,7 +24,7 @@ While the skateboard nose and tail are not measured individually, there is an ea
 
 ### Bearing size:
 
-Bearings on a skateboard are very important as they determine how smooth your ride will be. Bad bearings make it very hard to ride the skateboard. A simple test to see how good or bad your bearings are is to spin the wheels and see how long it takes for them to stop.
+Bearings on a skateboard are very important as they determine how smooth your ride will be. In general, bearing from the **[best skateboard brands](https://skateszone.com)** usually has an amazing features. Bad bearings make it very hard to ride the skateboard. A simple test to see how good or bad your bearings are is to spin the wheels and see how long it takes for them to stop.
 
  If the wheels spin for long without slowing down, you have very good bearings. Bearings are rated on a scale of 1-9. A high rating means that the bearings are very precise but also weaker. That’s why most people prefer a bearing of between 3-5 ratings. Within this range, the bearings are strong and long lasting.
 
