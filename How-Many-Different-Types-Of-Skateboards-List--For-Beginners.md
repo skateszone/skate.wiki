@@ -1,4 +1,4 @@
-As a beginner, skateboarding can be tough and challenging, especially if you do not really have in depth knowledge of the different types of skateboards. For this reason, there is the possibility of you making mistakes and even being cheated while purchasing [**best skateboards**](http://skateszone.com/the-top-8-best-skateboards-for-beginners-reviews-2017/) that will perfectly suit your taste and needs. 
+As a beginner, skateboarding can be tough and challenging, especially if you do not really have in depth knowledge of the different types of skateboards, see more here: [**https://skateadvisors.com/different-types-of-skateboards.html**](https://skateadvisors.com/different-types-of-skateboards.html). For this reason, there is the possibility of you making mistakes and even being cheated while purchasing best skateboards that will perfectly suit your taste and needs. 
 
 Therefore, if you are faced with the challenges of buying skateboard, you firstly should keep in mind how many type of skateboards there are and what kind of skateboarding you want.
 
@@ -20,7 +20,7 @@ Cruisers are intentionally and carefully planned for carving more than just outr
 
 Long Board: Modern long boards picture are believed to have developed gradually in the early 90s. The first examples were just shaped down snowboards. However, as interest grew, its producers began to produce different types of efficient and aesthetically pleasing boards. Unlike most another type of longboards, top-mount boards can reach excellent speeds whilst going downhill. 
 
-Finding a long board in particular and skateboard in general is not an easy challenge. You have to consider a lot of things. If you want to find some skateboard for yourself, it is time to check out our **[skateboard brands list](https://skateszone.com)** here.
+Finding a long board in particular and skateboard in general is not an easy challenge. You have to consider a lot of things. If you want to find some skateboard for yourself, it is time to **[check out our best skateboards list](https://skateadvisors.com)** here.
 
 Other downhill shapes such as the drop-through deck and the drop-down deck amongst others are specially designed to enable the skater perfectly lower to the ground for stability. Another type of best longboards for beginners is the pintail long boards. They can be as long as 44 inches and are specially designed for cruising. 
 
