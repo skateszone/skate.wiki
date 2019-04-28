@@ -1,10 +1,10 @@
 Skateboarding is one of the most fun and inexpensive ways to have fun while also exercising. It’s an activity that helps tone muscles, increase endurance and flexibility as well as burn a lot of calories. Skateboarding activity does not affect your joints and is thus safe. 
 
-Skateboarding is safe but it does not mean that you just need put the feet on the deck and skate, and do not care about the quality of the skateboard. So, in order to firstly ensure your safe, then have the perfect performance, YOU NEED A LIST OF [**best skateboards**](http://skateszone.com/the-top-8-best-skateboards-for-beginners-reviews-2017/). The best skateboards are the prebuilt ones from the shop, but as one builds confidence and becomes a pro, you can customize the skateboard to suit your needs. There are several guidelines when it comes to choosing the right skateboards.
+Skateboarding is safe but it does not mean that you just need put the feet on the deck and skate, and do not care about the quality of the skateboard. So, in order to firstly ensure your safe, then have the perfect performance, YOU NEED A LIST OF [**best skateboard for beginners at skateadvisors**](https://skateadvisors.com). The best skateboards are the prebuilt ones from the shop, but as one builds confidence and becomes a pro, you can customize the skateboard to suit your needs. There are several guidelines when it comes to choosing the right skateboards.
 
 ### Style and comfort:
 
-Style and comfort of a skateboard mostly depend on its quality of wheel, board, etc. If you want to have a great experience on your skateboard, you have better choose on from the **[top skateboard brands](https://skateszone.com)**.
+Style and comfort of a skateboard mostly depend on its quality of wheel, board, etc. If you want to have a great experience on your skateboard, you have better choose on from the top skateboard brands: **[https://skateadvisors.com/best-skateboard-brands.html](https://skateadvisors.com/best-skateboard-brands.html)**.
 
 The skating style of the skateboard user determines the type of board purchased. There are three general types of skateboards; the long boards, the street boards and the ramp boards (park boards). The main difference between the street and the ramp boards is the wheel size. 
 
