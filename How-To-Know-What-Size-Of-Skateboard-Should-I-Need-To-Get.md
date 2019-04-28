@@ -1,6 +1,6 @@
 Newbie skateboarders may thus find themselves asking the all-important question of what size skateboard should i get? In this article, I will explain some considerations that may choose from skateboards easier for you.
 
-Mastering the art of skateboarding is a very delicate task. A lot of practice and dedication is needed for one to become an expert skateboarder. It is therefore very important to have the best skateboards to ensure safety and comfort during the activity. And WE HAVE LIST OF **>>>** **[best skateboards](http://skateszone.com/the-top-8-best-skateboards-for-beginners-reviews-2017/)** for you with various sizes, designs, colors, and shapes.
+Mastering the art of skateboarding is a very delicate task. A lot of practice and dedication is needed for one to become an expert skateboarder. It is therefore very important to have the best skateboards to ensure safety and comfort during the activity. And WE HAVE **[list of best skateboard for beginners](https://skateadvisors.com)** for you with various sizes, designs, colors, and shapes.
 
 ### Skateboard Deck Size – Width
 
@@ -24,7 +24,7 @@ While the skateboard nose and tail are not measured individually, there is an ea
 
 ### Bearing size:
 
-Bearings on a skateboard are very important as they determine how smooth your ride will be. In general, bearing from the **[best skateboard brands](https://skateszone.com)** usually has an amazing features. Bad bearings make it very hard to ride the skateboard. A simple test to see how good or bad your bearings are is to spin the wheels and see how long it takes for them to stop.
+Bearings on a skateboard are very important as they determine how smooth your ride will be. In general, bearing from the best skateboard brands usually has an amazing features. Bad bearings make it very hard to ride the skateboard. A simple test to see how good or bad your bearings are is to spin the wheels and see how long it takes for them to stop.
 
  If the wheels spin for long without slowing down, you have very good bearings. Bearings are rated on a scale of 1-9. A high rating means that the bearings are very precise but also weaker. That’s why most people prefer a bearing of between 3-5 ratings. Within this range, the bearings are strong and long lasting.
 
@@ -38,7 +38,7 @@ Low trucks are best suited for stationary skateboarding while the higher trucks 
 
 ## Skateboard Size Chart
 
-If you are wondering what size of skateboards should you get? These descriptions will offer great insights.
+If you are wondering what size of skateboards should you get, read here: [**https://skateadvisors.com/what-size-skateboard-should-i-get.html**](https://skateadvisors.com/what-size-skateboard-should-i-get.html)
 
 ### Micro Skateboard:
 Deck width: 6.5″ – 6.75.”
