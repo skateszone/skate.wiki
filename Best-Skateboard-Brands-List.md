@@ -28,7 +28,7 @@ Plan B decks have a lot of materials that will make it slide better. You don’t
  
 ![best skateboard brands](http://www.zeroskateboards.com/zero/sp15/D1/images/xdecks-01.jpg.pagespeed.ic._KW6Hr1x40.jpg)
 
-If you want to purchase one of the **[good quality skateboard on the market](https://skateadvisors.com)** on the market, you should choose Zero Skateboards. It is one of the oldest skateboard brands that started back in the last century. Most of them contain significant and sturdy materials that will provide you additional toughness and response. At the same time, you will enjoy substantial graphics and other features such as bottom surface, which makes it perfect for slides. 
+If you want to purchase one of the **[good skateboard for beginners on the market](https://skateadvisors.com/best-skateboard-for-beginners.html)** on the market, you should choose Zero Skateboards. It is one of the oldest skateboard brands that started back in the last century. Most of them contain significant and sturdy materials that will provide you additional toughness and response. At the same time, you will enjoy substantial graphics and other features such as bottom surface, which makes it perfect for slides. 
 
 If you want to purchase this particular skateboard deck, you won’t get wrong anyhow. You will enjoy fantastic appearance with black and white skulls style that will increase your confidence and enjoyment.
 
@@ -98,4 +98,6 @@ Habitat is one of the most popular and best skateboard brands on the market. You
 
 All boards contain iconic and artistic graphics for better appearance. You can choose various types of Habitat skateboards such as those with lighter deck, corrugated bottom ply decks or earth tone decks.
 
-Nowadays, there are a plenty of skateboard brands in the market, so it is not easy to find the [**best skateboards**](https://medium.com/@skateszone/how-to-choose-a-good-skateboard-for-beginners-b6e9e0d0f6e5). We are glad to give you all necessary informations within an article
+Nowadays, there are a plenty of skateboard brands in the market, so it is not easy to find the [**best skateboards**](https://medium.com/@skateszone/how-to-choose-a-good-skateboard-for-beginners-b6e9e0d0f6e5). We are glad to give you all necessary informations within an article.
+
+Incoming search: best skateboard brands list , good skateboard brands
