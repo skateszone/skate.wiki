@@ -1,6 +1,6 @@
 Newbie skateboarders may thus find themselves asking the all-important question of what size skateboard should i get? In this article, I will explain some considerations that may choose from skateboards easier for you.
 
-Mastering the art of skateboarding is a very delicate task. A lot of practice and dedication is needed for one to become an expert skateboarder. It is therefore very important to have the best skateboards to ensure safety and comfort during the activity. And WE HAVE **[list of best skateboard for beginners](https://skateadvisors.com)** for you with various sizes, designs, colors, and shapes.
+Mastering the art of skateboarding is a very delicate task. A lot of practice and dedication is needed for one to become an expert skateboarder. It is therefore very important to have the best skateboards to ensure safety and comfort during the activity. And WE HAVE **[list of best skateboard for beginners](https://skateadvisors.com/best-skateboard-for-beginners.html)** for you with various sizes, designs, colors, and shapes.
 
 ### Skateboard Deck Size – Width
 
@@ -64,3 +64,5 @@ Personal preferences will dominate your decision at the end of the day, but you 
 
 This article should help answer your questions about how to choose a [**best skateboard for beginners**](https://medium.com/@skateszone/how-to-choose-a-good-skateboard-for-beginners-b6e9e0d0f6e5
 ). If you have enjoyed this article, visit our site and get yourself an awesome skateboard with your newly acquired skateboard sizing knowledge! It’s with your support that we can continue putting out in-depth guides. Without you, we will die off! Thank you for your support!
+
+Incoming Search: what size skateboard do i need, skateboard sizes
